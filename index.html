@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHUTTLE — Sewa Lapangan Badminton</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">◆</span>
+      <span class="logo-text">SHUTTLE</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#lapangan">Lapangan</a></li>
+      <li><a href="#jadwal">Jadwal</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+    <a href="#pesan" class="btn-nav">Pesan Sekarang</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#tentang" class="mob-link">Tentang</a></li>
+      <li><a href="#lapangan" class="mob-link">Lapangan</a></li>
+      <li><a href="#jadwal" class="mob-link">Jadwal</a></li>
+      <li><a href="#kontak" class="mob-link">Kontak</a></li>
+      <li><a href="#pesan" class="mob-link btn-mob">Pesan Sekarang</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Lapangan Premium · Bogor
+      </div>
+      <h1 class="hero-title reveal delay-1">
+        Bermain Lebih<br />
+        <em>Prestisius.</em>
+      </h1>
+      <p class="hero-subtitle reveal delay-2">
+        Fasilitas lapangan badminton standar nasional dengan nuansa eksklusif.<br />
+        Nikmati pengalaman bermain yang tak terlupakan.
+      </p>
+      <div class="hero-cta reveal delay-3">
+        <a href="#pesan" class="btn-primary">Reservasi Lapangan</a>
+        <a href="#lapangan" class="btn-ghost">Lihat Lapangan ↓</a>
+      </div>
+    </div>
+    <div class="hero-stats reveal delay-4">
+      <div class="stat">
+        <span class="stat-num">6</span>
+        <span class="stat-label">Lapangan</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">5K+</span>
+        <span class="stat-label">Member Aktif</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">07.00</span>
+        <span class="stat-label">Buka Setiap Hari</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG -->
+  <section class="tentang" id="tentang">
+    <div class="container">
+      <div class="tentang-grid">
+        <div class="tentang-img-wrap reveal">
+          <div class="tentang-img-card">
+            <div class="img-label">Est. 2019</div>
+            <div class="court-visual">
+              <div class="court-lines">
+                <div class="cl-outer"></div>
+                <div class="cl-net"></div>
+                <div class="cl-service-l"></div>
+                <div class="cl-service-r"></div>
+                <div class="cl-mid"></div>
+                <div class="cl-left"></div>
+                <div class="cl-right"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tentang-badge-float">
+            <span>★</span>
+            <div>
+              <strong>4.9/5</strong>
+              <small>Rating Google</small>
+            </div>
+          </div>
+        </div>
+        <div class="tentang-text reveal delay-1">
+          <span class="section-label">Tentang Kami</span>
+          <h2 class="section-title">Standar Terbaik,<br /><em>Harga Terjangkau</em></h2>
+          <p>
+            SHUTTLE hadir sebagai destinasi olahraga premium di Bogor. Kami percaya bahwa semua kalangan berhak menikmati fasilitas lapangan yang berkualitas tinggi dengan harga yang bersahabat.
+          </p>
+          <p>
+            Setiap lapangan kami dirancang dengan pencahayaan optimal, lantai vinyl anti-slip, dan ventilasi udara terbaik untuk mendukung performa terbaik Anda.
+          </p>
+          <ul class="feature-list">
+            <li><span class="feat-icon">◆</span> Lantai Vinyl BWF Standard</li>
+            <li><span class="feat-icon">◆</span> Pencahayaan LED 2000 Lux</li>
+            <li><span class="feat-icon">◆</span> AC & Ventilasi Premium</li>
+            <li><span class="feat-icon">◆</span> Parkir Luas & CCTV 24 Jam</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAPANGAN -->
+  <section class="lapangan" id="lapangan">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Pilihan Lapangan</span>
+        <h2 class="section-title">Temukan Lapangan<br /><em>Ideal Anda</em></h2>
+      </div>
+      <div class="cards-grid">
+
+        <div class="card reveal delay-1">
+          <div class="card-header" style="--card-accent: #c9a96e;">
+            <span class="card-num">01</span>
+            <span class="card-badge">Tersedia</span>
+          </div>
+          <h3 class="card-title">Lapangan A</h3>
+          <p class="card-desc">Lapangan standar dengan kapasitas penonton hingga 50 orang. Cocok untuk latihan maupun turnamen kecil.</p>
+          <ul class="card-features">
+            <li>Vinyl Yonex Grade A</li>
+            <li>LED 1800 Lux</li>
+            <li>AC Sentral</li>
+          </ul>
+          <div class="card-footer">
+            <div class="card-price">
+              <span class="price-main">Rp 75.000</span>
+              <span class="price-unit">/ jam</span>
+            </div>
+            <a href="#pesan" class="btn-card">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card card-featured reveal delay-2">
+          <div class="card-header" style="--card-accent: #c9a96e;">
+            <span class="card-num">02</span>
+            <span class="card-badge badge-gold">Favorit</span>
+          </div>
+          <h3 class="card-title">Lapangan B</h3>
+          <p class="card-desc">Lapangan premium dengan tribun eksklusif dan sistem pencahayaan terbaik. Pengalaman bermain setara gedung olahraga nasional.</p>
+          <ul class="card-features">
+            <li>Vinyl Li-Ning Pro</li>
+            <li>LED 2000 Lux</li>
+            <li>AC Individual + Fan</li>
+            <li>Tribun 100 Orang</li>
+          </ul>
+          <div class="card-footer">
+            <div class="card-price">
+              <span class="price-main">Rp 100.000</span>
+              <span class="price-unit">/ jam</span>
+            </div>
+            <a href="#pesan" class="btn-card">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card reveal delay-3">
+          <div class="card-header" style="--card-accent: #c9a96e;">
+            <span class="card-num">03</span>
+            <span class="card-badge">Tersedia</span>
+          </div>
+          <h3 class="card-title">Lapangan C</h3>
+          <p class="card-desc">Lapangan ekonomis namun tetap nyaman dengan standar fasilitas yang terjaga. Pilihan hemat untuk latihan rutin.</p>
+          <ul class="card-features">
+            <li>Vinyl Standar</li>
+            <li>LED 1500 Lux</li>
+            <li>Kipas Industri</li>
+          </ul>
+          <div class="card-footer">
+            <div class="card-price">
+              <span class="price-main">Rp 50.000</span>
+              <span class="price-unit">/ jam</span>
+            </div>
+            <a href="#pesan" class="btn-card">Pesan</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- JADWAL -->
+  <section class="jadwal" id="jadwal">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Jadwal & Ketersediaan</span>
+        <h2 class="section-title">Cek Slot<br /><em>Tersedia</em></h2>
+      </div>
+      <div class="jadwal-wrap reveal delay-1">
+        <div class="jadwal-header">
+          <div class="jadwal-day active-day" data-day="sen">Sen</div>
+          <div class="jadwal-day" data-day="sel">Sel</div>
+          <div class="jadwal-day" data-day="rab">Rab</div>
+          <div class="jadwal-day" data-day="kam">Kam</div>
+          <div class="jadwal-day" data-day="jum">Jum</div>
+          <div class="jadwal-day" data-day="sab">Sab</div>
+          <div class="jadwal-day" data-day="min">Min</div>
+        </div>
+        <div class="jadwal-body">
+          <div class="jadwal-legend">
+            <span class="legend-dot dot-available"></span> Tersedia
+            <span class="legend-dot dot-booked"></span> Terisi
+            <span class="legend-dot dot-peak"></span> Peak Hour
+          </div>
+          <div class="jadwal-slots" id="jadwalSlots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="testimoni">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Testimoni</span>
+        <h2 class="section-title">Kata Mereka<br /><em>Tentang Kami</em></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card reveal delay-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Lapangan bersih, AC dingin, dan petugasnya ramah. Sudah jadi langganan setiap weekend!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">RH</div>
+            <div>
+              <strong>Rizky Hermawan</strong>
+              <small>Member Sejak 2021</small>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal delay-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Booking online mudah banget! Lantainya enak, nggak licin. Recommended buat yang cari lapangan di Bogor."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">SA</div>
+            <div>
+              <strong>Siti Aisyah</strong>
+              <small>Member Sejak 2022</small>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal delay-3">
+          <div class="testi-stars">★★★★☆</div>
+          <p class="testi-text">"Tempatnya strategis dan parkirnya luas. Harga juga terjangkau untuk kualitas segini. Puas!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">BW</div>
+            <div>
+              <strong>Budi Wijaya</strong>
+              <small>Member Sejak 2023</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM PESAN -->
+  <section class="pesan" id="pesan">
+    <div class="container">
+      <div class="pesan-grid">
+        <div class="pesan-text reveal">
+          <span class="section-label">Reservasi</span>
+          <h2 class="section-title">Pesan Lapangan<br /><em>Sekarang</em></h2>
+          <p>Isi formulir pemesanan dan tim kami akan mengkonfirmasi dalam waktu 15 menit. Pembayaran bisa dilakukan di tempat atau via transfer.</p>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="ci-icon">☎</span>
+              <span>+62 812-3456-7890</span>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">✉</span>
+              <span>shuttle@badminton.id</span>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">⌖</span>
+              <span>Jl. Raya Pajajaran No. 12, Bogor</span>
+            </div>
+          </div>
+        </div>
+        <div class="form-wrap reveal delay-1">
+          <div class="form-inner" id="formWrap">
+            <div class="form-group">
+              <label>Nama Lengkap</label>
+              <input type="text" id="nama" placeholder="Masukkan nama Anda" />
+            </div>
+            <div class="form-group">
+              <label>Nomor WhatsApp</label>
+              <input type="tel" id="wa" placeholder="+62 8xx-xxxx-xxxx" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Pilih Lapangan</label>
+                <select id="lapangan-select">
+                  <option value="">— Pilih —</option>
+                  <option>Lapangan A — Rp 75.000/jam</option>
+                  <option>Lapangan B — Rp 100.000/jam</option>
+                  <option>Lapangan C — Rp 50.000/jam</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Durasi</label>
+                <select id="durasi">
+                  <option value="">— Pilih —</option>
+                  <option>1 Jam</option>
+                  <option>2 Jam</option>
+                  <option>3 Jam</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Tanggal</label>
+                <input type="date" id="tanggal" />
+              </div>
+              <div class="form-group">
+                <label>Jam Mulai</label>
+                <select id="jam">
+                  <option value="">— Pilih —</option>
+                  <option>07:00</option><option>08:00</option><option>09:00</option>
+                  <option>10:00</option><option>11:00</option><option>12:00</option>
+                  <option>13:00</option><option>14:00</option><option>15:00</option>
+                  <option>16:00</option><option>17:00</option><option>18:00</option>
+                  <option>19:00</option><option>20:00</option><option>21:00</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn-submit" id="btnSubmit" type="button">
+              <span>Konfirmasi Reservasi</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h3>Reservasi Terkirim!</h3>
+            <p>Tim kami akan menghubungi Anda dalam 15 menit untuk konfirmasi.</p>
+            <button class="btn-ghost-small" id="btnReset">Buat Reservasi Lain</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">◆</span>
+            <span class="logo-text">SHUTTLE</span>
+          </div>
+          <p>Lapangan badminton premium dengan standar terbaik di Bogor.</p>
+        </div>
+        <div class="footer-links-col">
+          <strong>Navigasi</strong>
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#lapangan">Lapangan</a>
+          <a href="#jadwal">Jadwal</a>
+          <a href="#pesan">Reservasi</a>
+        </div>
+        <div class="footer-links-col">
+          <strong>Jam Operasional</strong>
+          <span>Senin – Jumat</span>
+          <span>07:00 – 22:00 WIB</span>
+          <span>Sabtu – Minggu</span>
+          <span>06:00 – 23:00 WIB</span>
+        </div>
+        <div class="footer-links-col">
+          <strong>Ikuti Kami</strong>
+          <a href="#">Instagram</a>
+          <a href="#">WhatsApp</a>
+          <a href="#">Google Maps</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 SHUTTLE. All rights reserved.</span>
+        <span>Dibuat dengan ♡ di Bogor</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
